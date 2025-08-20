@@ -1,2 +1,2 @@
 # Traffic-Light-Management
-This project shows the management of traffic lights on a T - intersection way (or a three sided way), so that the way gets cleared easily.
+This project demonstrates the management of traffic lights at a T-intersection (three-way junction) to ensure smooth and efficient traffic flow. The system is designed to optimize signal switching for clearing the way effectively, minimizing congestion and improving road safety.
